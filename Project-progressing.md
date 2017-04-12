@@ -1,5 +1,5 @@
 # **Git Team Project Progressing**
-팀회의를 통해 Commit, Branch, Source style 등 프로젝트를 진행함에 있어 필요한 기본적인 규칙들을 정해 Team project process Rules에 정의 해놓음
+ 팀회의를 통해 Commit, Branch, Source style 등 프로젝트를 진행함에 있어 필요한 기본적인 규칙들을 정해 [Team project process Rules](https://github.com/kimshzxc/swproject-team-4/wiki/Team-project-process-Rules)에 정의 해놓고 해당 규칙에 따라 프로젝트를 진행한다. 그외에 프로젝트 진행중 프로젝트에 필요한 사항이 발견될시 팀원간의 회의를 통해 결정하며 결정된 내용은 [Team project process Rules](https://github.com/kimshzxc/swproject-team-4/wiki/Team-project-process-Rules)에 업데이트 해놓는다.
  
 # **v0.0**
 ### 목표
