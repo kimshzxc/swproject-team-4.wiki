@@ -1,5 +1,5 @@
 # **Git Team Project Progressing**
-팀회의를 통해 Commit, Branch, Source style 등 프로젝트를 진행함에 있어 필요한 기본적인 규칙들을 정해 Project Rules에 정의 해놓음
+팀회의를 통해 Commit, Branch, Source style 등 프로젝트를 진행함에 있어 필요한 기본적인 규칙들을 정해 _Team project process Rules_에 정의 해놓음
  
 # **v0.0**
 ### 목표
